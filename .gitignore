@@ -1,0 +1,27 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Vendor directory
+/vendor
+
+# Dependencies (modules)
+/go.mod
+/go.sum
+
+# Go workspace cache
+/go/pkg/mod/
+
+# IDE
+.idea/
+*.iml
+
+# Temporary files
+*~
+#VSCode
+.vscode/
