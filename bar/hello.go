@@ -1,20 +1,20 @@
-package main
+package bar
 
 import "fmt"
 
-func print_line(message ...string) {
-	if len(message) == 0 {
+func print_line(messages ...string) {
+	if len(messages) == 0 {
 		fmt.Println("--------------------------------------------------")
 	} else {
 		fmt.Println("--------------------------------------------------")
-		for _, msg := range message {
+		for _, msg := range messages {
 			fmt.Println(msg)
 		}
 		fmt.Println("--------------------------------------------------")
 	}
 }
 
-func main() {
+func Hello() {
 
 	print_line("Welcome to the Go programming language!", "Let's explore some basic features.")
 
