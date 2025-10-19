@@ -38,5 +38,17 @@
 			},
 			"detail": "cd /Users/bob/dev/golang/hello; go test ${fileDirname}"
 		},
+		{
+			"label": "Go: Test All Packages",
+			"type": "shell",
+			"command": "go",
+			"args": ["test", "./...", "-v"],
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"panel": "shared"
+			},
+			"problemMatcher": []
+		},
 	]
 }
