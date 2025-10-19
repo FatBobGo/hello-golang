@@ -1,0 +1,42 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+            "label": "Run Go Tests for current file",
+            "type": "go",
+            // "command": "go test -v ./...",
+            "command": "test",
+			"args": [
+				"-v",
+				"-timeout",
+				"10s",
+				"study.golang/hello/${fileDirnameBasename}",
+			],
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$go"
+            ],
+            "detail": "Runs all Go unit tests in the workspace."
+        },
+		{
+			"type": "go",
+			"label": "go: test package",
+			"command": "test",
+			"args": [
+				"-v",
+				"${fileDirname}"
+			],
+			"problemMatcher": [
+				"$go"
+			],
+			"group": {
+				"kind": "test",
+				"isDefault": false
+			},
+			"detail": "cd /Users/bob/dev/golang/hello; go test ${fileDirname}"
+		},
+	]
+}
