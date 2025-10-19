@@ -2,9 +2,9 @@ package main
 
 import (
 	"fmt"
-	"study.golang/hello/bar"
-	"study.golang/hello/foo"
-	bar2 "study.golang/hello/foo/bar"
+	"study.golang/hello-golang/bar"
+	"study.golang/hello-golang/foo"
+	bar2 "study.golang/hello-golang/foo/bar"
 )
 
 func main()  {

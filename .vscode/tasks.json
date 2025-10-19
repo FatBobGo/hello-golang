@@ -10,7 +10,7 @@
 				"-v",
 				"-timeout",
 				"10s",
-				"study.golang/hello/${fileDirnameBasename}",
+				"study.golang/hello-golang/${fileDirnameBasename}",
 			],
             "group": {
                 "kind": "test",
